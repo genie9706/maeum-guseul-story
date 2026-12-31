@@ -1634,6 +1634,48 @@
   @media (max-width:520px){.hs-vis{height:470px!important}.hero h1.hs-h{font-size:min(40px,8.6vw)!important}}
   .hs-bub.hb1{left:-12%!important;top:30%!important}
   @media (max-width:520px){.hs-bub.hb1{left:0!important;top:34%!important}}
+
+  /* ===== hero D: bento ===== */
+  .hsplit{display:none!important}
+  .hbento{position:relative;z-index:2;max-width:1320px;margin:0 auto;box-sizing:border-box;padding:96px 48px 56px 200px;display:grid;grid-template-columns:1.5fr 1fr .95fr;grid-template-rows:auto auto;gap:18px;min-height:min(100vh,900px);align-content:center}
+  .bt{position:relative;overflow:hidden;background:rgba(255,255,255,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:32px;padding:30px;box-shadow:0 20px 50px rgba(110,90,180,.10);box-sizing:border-box;animation:btIn .8s cubic-bezier(.2,.8,.2,1) both}
+  .bt-ai{animation-delay:.1s}.bt-me{animation-delay:.2s}.bt-app{animation-delay:.3s}
+  @keyframes btIn{from{opacity:0;transform:translateY(24px)}}
+  .bt-title{grid-column:1;grid-row:1/3;display:flex;flex-direction:column;justify-content:center;padding:48px 44px}
+  .bt-ai{grid-column:2;grid-row:1}
+  .bt-me{grid-column:2;grid-row:2;background:linear-gradient(150deg,#1d1b34,#2b2452)!important;color:#fff;border-color:transparent}
+  .bt-app{grid-column:3;grid-row:1/3;padding:24px 24px 0;display:flex;flex-direction:column;align-items:center;background:linear-gradient(170deg,rgba(255,232,243,.8),rgba(234,228,255,.8))!important}
+  .bt-k{font-size:13px;font-weight:800;letter-spacing:.04em;color:#8a4fe0;margin-bottom:6px;align-self:flex-start}
+  .bt-me .bt-k{color:#c9b8ff}
+  .bt-num{font-family:"GmarketSans","Noto Sans KR",sans-serif;font-weight:700;font-size:64px;line-height:1;letter-spacing:-.04em;color:#2f2c4a}
+  .bt-num small{font-size:22px;margin-left:4px;color:#8a87a0;letter-spacing:0}
+  .bt-me .bt-num{color:#fff}.bt-me .bt-num small{color:#b9b5d6}
+  .bt-orbs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:18px 0 10px}
+  .bt-orbs span{display:flex;flex-direction:column;align-items:center;gap:4px}
+  .bt-orbs img{width:100%;max-width:46px;animation:hsF 3.6s ease-in-out infinite}
+  .bt-orbs span:nth-child(2n) img{animation-delay:-1.2s}.bt-orbs span:nth-child(3n) img{animation-delay:-2.1s}
+  .bt-orbs i{font-style:normal;font-size:11px;font-weight:700;color:#77738f;white-space:nowrap}
+  .bt-cap{margin:0;font-size:13.5px;line-height:1.6;color:#77738f;word-break:keep-all}
+  .bt-me .bt-cap{color:#c9c5e6;margin-top:12px}
+  .bt-me-ic{position:absolute;right:-6px;bottom:-10px;width:120px;color:rgba(255,255,255,.08)}
+  .bt-phone{position:relative;width:100%;max-width:250px;aspect-ratio:1000/2164;margin-top:10px;border-radius:32px 32px 0 0;overflow:hidden;background:#fff;box-shadow:0 0 0 8px #1d1b2e,0 30px 60px rgba(60,40,140,.25);flex:1;min-height:0}
+  .bt-phone .hs-scr{display:block;width:100%;height:auto}
+  .bt-phone .hs-orb{left:27%;top:24.5%;width:46%}
+  .bt-title .hs-sub{font-size:17px}
+  .bt-title .hero h1.hs-h,.hero .bt-title h1.hs-h{font-size:clamp(38px,3.6vw,54px)!important}
+  @media (max-width:1099px){.hbento{padding:100px 32px 48px}}
+  @media (max-width:900px){.hbento{grid-template-columns:1fr 1fr;padding:100px 20px 40px}.bt-title{grid-column:1/3;grid-row:auto;text-align:center;align-items:center;padding:36px 24px}.bt-title .hs-btns{justify-content:center}.hero .bt-title h1.hs-h{text-align:center}.hero .bt-title h1.hs-h .t2{justify-content:center}.bt-ai{grid-column:1/3;grid-row:auto}.bt-me{grid-column:1;grid-row:auto}.bt-app{grid-column:2;grid-row:auto}}
+  @media (max-width:520px){.hbento{grid-template-columns:1fr}.bt-ai,.bt-me,.bt-app,.bt-title{grid-column:1}.bt-orbs i{display:none}}
+  @media (prefers-reduced-motion:reduce){.bt,.bt-orbs img{animation:none}}
+
+  .bt{text-align:left!important}
+  .bt-title{align-items:flex-start}
+  .bt-title .hs-chip{align-self:flex-start}
+  .hero .bt-title h1.hs-h{font-size:clamp(32px,2.9vw,46px)!important;text-align:left}
+  .hero .bt-title h1.hs-h .t2{justify-content:flex-start}
+  .bt-title .hs-sub{text-align:left}
+  .bt-orbs i{text-align:center}
+  @media (max-width:900px){.bt-title{align-items:center;text-align:center!important}.bt-title .hs-chip{align-self:center}.bt-title .hs-sub{text-align:center}.hero .bt-title h1.hs-h{text-align:center}.hero .bt-title h1.hs-h .t2{justify-content:center}}
 </style>
 </head>
 <body>
@@ -1650,19 +1692,16 @@
 <!-- HERO -->
 <div class="hero">
   <div class="far" aria-hidden="true"><i class="m1"></i><i class="m2"></i></div>
-  <div class="hsplit">
-    <div class="hs-tx">
+  <div class="hbento">
+    <div class="bt bt-title">
       <span class="hs-chip">AI 팀과 함께 만든 앱 이야기</span>
       <h1 class="hs-h"><span class="l1">말로 부탁했더니,</span><br><span class="t2"><em class="mg-em">마음구슬</em><span class="t-rest">이 생겼어요</span></span></h1>
-      <p class="hs-sub">사람 한 명과 AI 팀원 여섯 명이 감정을 담는 작은 구슬 앱을 만들었어요.<br>어떻게 나눠 일했는지 차근차근 보여 드릴게요.</p>
+      <p class="hs-sub">사람 한 명과 AI 팀원 여섯 명이 감정을 담는 작은 구슬 앱을 만들었어요. 어떻게 나눠 일했는지 차근차근 보여 드릴게요.</p>
       <div class="hs-btns"><a class="hs-b1" href="#story">이야기 보기 <span>→</span></a><a class="hs-b2" href="https://genie9706.github.io/maeum-guseul-proto/">앱 미리보기</a></div>
     </div>
-    <div class="hs-vis" aria-hidden="true">
-      <div class="hs-phone"><img class="hs-scr" src="mg/app_home.png" alt=""><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></div>
-      <img class="hs-fo f1" src="mg/live_gippeum_c_s.svg" alt=""><img class="hs-fo f2" src="mg/live_seulpeum_a_s.svg" alt=""><img class="hs-fo f3" src="mg/live_pyeongon_b_s.svg" alt="">
-      <div class="hs-bub hb1"><img src="mg/live_seollem_a_s.svg" alt=""><span>구슬 디자인 다 했어요!<small>척척이 · 디자인</small></span></div>
-      <div class="hs-bub hb2"><img src="mg/live_seulpeum_a_s.svg" alt=""><span>4곳 모두 반영 확인!<small>냉철이 · 총괄</small></span></div>
-    </div>
+    <div class="bt bt-ai"><div class="bt-k">AI 팀원</div><div class="bt-num">6<small>명</small></div><div class="bt-orbs"><span><img src="mg/live_seollem_a_s.svg" alt=""><i>척척이</i></span><span><img src="mg/live_pyeongon_b_s.svg" alt=""><i>정민이</i></span><span><img src="mg/live_gippeum_c_s.svg" alt=""><i>민석이</i></span><span><img src="mg/live_buran_a_s.svg" alt=""><i>희진이</i></span><span><img src="mg/live_hwanam_b_s.svg" alt=""><i>만능이</i></span><span><img src="mg/live_seulpeum_a_s.svg" alt=""><i>냉철이</i></span></div><p class="bt-cap">디자인 · 시나리오 · 프로토타입 · 모션 · 개발 · 총괄</p></div>
+    <div class="bt bt-me"><div class="bt-k">사람</div><div class="bt-num">1<small>명</small></div><p class="bt-cap">무엇을 만들지 정하고,<br>결과를 골라요</p><svg class="bt-me-ic" viewBox="0 0 48 48"><circle cx="24" cy="18" r="8" fill="currentColor"/><path d="M8 46c0-9 7-15 16-15s16 6 16 15Z" fill="currentColor"/></svg></div>
+    <div class="bt bt-app"><div class="bt-k">실제 앱 화면</div><div class="bt-phone"><img class="hs-scr" src="mg/app_home.png" alt="마음구슬 앱 홈 화면"><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></div></div>
   </div>
   <div class="hx">
     <h1><span class="l1">말로 부탁했더니,</span><br><span class="t2"><em class="mg-em">마음구슬</em><span class="t-rest">이 생겼어요</span></span></h1>
