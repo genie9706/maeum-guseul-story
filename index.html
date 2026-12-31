@@ -1744,6 +1744,28 @@
 #story{position:relative;z-index:3;margin-top:-44px!important;border-radius:44px 44px 0 0;background-color:#fff}
 @media (max-width:900px){.hill{height:auto;aspect-ratio:3/4;min-height:0}.hl-svg{object-fit:cover}.hl-copy{top:90px}}
 .hl-scrorb{animation:hlF 5s ease-in-out infinite;transform-box:fill-box}@media (max-width:900px){.hill{aspect-ratio:4/5!important}}
+
+.hill{display:none!important}
+#story{margin-top:0!important;border-radius:0!important}
+.hero{background:linear-gradient(180deg,#ece8f3,#f6f1f6)!important}
+.hs{box-sizing:border-box;padding:24px 40px 0 200px;max-width:1440px;margin:0 auto}
+.hs-in{position:relative;background:#f6f5f7;border-radius:32px;height:min(calc(100vh - 48px),820px);min-height:600px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 30px 80px -40px rgba(70,50,110,.25)}
+.hs-ey{display:flex;align-items:center;gap:14px;font-family:PretendardT,Pretendard,sans-serif;font-size:17px;font-weight:500;color:#6c6676;letter-spacing:-.01em}
+.hs-ey::before,.hs-ey::after{content:"";width:22px;height:1px;background:#a7a1b0}
+.hs-word{position:relative;display:flex;align-items:center;justify-content:center;margin:18px 0 0!important;font-family:Pretendard,sans-serif!important;font-weight:700!important;font-size:clamp(110px,13.5vw,210px)!important;line-height:1!important;letter-spacing:-.05em!important;color:#2d2b33!important}
+.hs-gap{display:inline-block;width:.42em}
+.hs-orb{position:absolute;left:50%;top:50%;width:1.12em;height:1.12em;transform:translate(-50%,-52%);filter:drop-shadow(0 26px 30px rgba(230,90,160,.28)) drop-shadow(0 6px 10px rgba(60,30,70,.12));animation:hsF 6s ease-in-out infinite}
+@keyframes hsF{50%{transform:translate(-50%,-58%)}}
+@media (prefers-reduced-motion:reduce){.hs-orb{animation:none}}
+.hs-d{margin:44px 0 0!important;padding:0!important;font-size:18px;line-height:1.6;color:#3a3742;font-weight:500;letter-spacing:-.01em}
+.hs-btn{margin-top:26px;display:inline-flex;align-items:center;padding:14px 26px;border-radius:999px;background:linear-gradient(90deg,#ff5f9e,#a45cff);color:#fff!important;font-weight:600;font-size:16px;text-decoration:none;box-shadow:0 12px 26px -10px rgba(220,80,170,.6);transition:transform .25s}
+.hs-btn:hover{transform:translateY(-2px)}
+@media (max-width:1099px){.hs{padding:20px 24px 0}}
+@media (max-width:900px){.hs{padding:84px 14px 0}.hs-in{height:auto;min-height:0;padding:80px 16px 64px;border-radius:24px}.hs-word{font-size:clamp(64px,19vw,120px)!important}.hs-d{font-size:16px;margin-top:32px!important}}
+html body .hero h1.hs-word{font-size:clamp(120px,14vw,220px)!important;margin:22px 0 0!important;line-height:1!important;letter-spacing:-.05em!important;font-weight:700!important}
+html body .hero .hs-d{margin-top:52px!important}
+@media (max-width:900px){html body .hero h1.hs-word{font-size:clamp(70px,20vw,130px)!important}html body .hero .hs-d{margin-top:34px!important}}
+html body .hero .hs-orb{width:1.75em;height:1.75em;transform:translate(-50%,-50%)}html body .hero .hs-gap{width:.3em}@keyframes hsF{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-54%)}}html body .hero .hs-d{margin-top:70px!important}
 </style>
 </head>
 <body>
@@ -1761,6 +1783,13 @@
 <div class="hero">
   <div class="far" aria-hidden="true"><i class="m1"></i><i class="m2"></i></div>
 
+
+  <div class="hs"><div class="hs-in">
+    <div class="hs-ey">말로 부탁했더니 생긴 앱</div>
+    <h1 class="hs-word" aria-label="마음구슬"><span class="hs-l">마음</span><span class="hs-gap" aria-hidden="true"></span><span class="hs-r">구슬</span><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></h1>
+    <p class="hs-d">감정이 구슬로 떠오르는 앱,<br>AI 팀에게 말로 부탁해서 만들었어요.</p>
+    <a class="hs-btn" href="#story">이야기 보기</a>
+  </div></div>
   <div class="hill">
     <svg class="hl-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs>
