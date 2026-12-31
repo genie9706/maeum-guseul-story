@@ -1728,6 +1728,22 @@
 @media (max-width:900px){.hb3-in{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}.h3-title{grid-row:auto;grid-column:1/3;padding:32px 28px;min-height:380px}.h3t:not(.h3-title){aspect-ratio:1/.8}.hb3{padding:16px 16px 48px}}
 .hb3 .h3-d{padding:0!important;margin:auto 0 22px!important;text-align:left!important;text-indent:0!important;max-width:440px!important;width:auto!important}.h3-h{margin-top:18px!important}
 .hb3 .h3-h{margin-top:30px!important}
+
+.hero .hx,.hero .stage,.hero .far,.hb3{display:none!important}
+.hero{padding:0!important;min-height:0!important;background:#cfc6e4!important}
+.hill{position:relative;height:min(100vh,900px);min-height:620px;overflow:hidden}
+.hl-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hl-copy{position:absolute;left:0;right:0;top:clamp(80px,12vh,130px);text-align:center;z-index:2;padding:0 24px}
+.hl-l1{font-family:PretendardT,Pretendard,sans-serif;font-weight:500;font-size:clamp(18px,1.5vw,22px);color:#4b4262;opacity:.85}
+.hl-h{margin:10px 0 0!important;font-family:Pretendard,sans-serif!important;font-weight:700!important;font-size:clamp(40px,4.4vw,66px)!important;line-height:1.15!important;letter-spacing:-.02em!important;color:#2b2340!important}
+.hl-h .mg-em{font-size:1.1em}
+.hl-o{animation:hlF 6s ease-in-out infinite;transform-box:fill-box}
+.hl-o.o2{animation-delay:-2s}.hl-o.o3{animation-delay:-4s}
+@keyframes hlF{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.hl-o{animation:none}}
+#story{position:relative;z-index:3;margin-top:-44px!important;border-radius:44px 44px 0 0;background-color:#fff}
+@media (max-width:900px){.hill{height:auto;aspect-ratio:3/4;min-height:0}.hl-svg{object-fit:cover}.hl-copy{top:90px}}
+.hl-scrorb{animation:hlF 5s ease-in-out infinite;transform-box:fill-box}@media (max-width:900px){.hill{aspect-ratio:4/5!important}}
 </style>
 </head>
 <body>
@@ -1744,6 +1760,81 @@
 <!-- HERO -->
 <div class="hero">
   <div class="far" aria-hidden="true"><i class="m1"></i><i class="m2"></i></div>
+
+  <div class="hill">
+    <svg class="hl-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="hlWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc6e4"/><stop offset=".6" stop-color="#ddd2e6"/><stop offset="1" stop-color="#e8d9e2"/></linearGradient>
+<linearGradient id="hlSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f86c9"/><stop offset=".55" stop-color="#c3a3d6"/><stop offset="1" stop-color="#f4c3c7"/></linearGradient>
+<linearGradient id="hlDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d6c8"/><stop offset="1" stop-color="#d8bfae"/></linearGradient>
+<linearGradient id="hlDeskF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7a995"/><stop offset="1" stop-color="#b8998a"/></linearGradient>
+<linearGradient id="hlCurt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+<radialGradient id="hlGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd6ea" stop-opacity=".95"/><stop offset=".35" stop-color="#ffb3d6" stop-opacity=".45"/><stop offset="1" stop-color="#ffb3d6" stop-opacity="0"/></radialGradient>
+<radialGradient id="hlPool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1f7" stop-opacity=".9"/><stop offset="1" stop-color="#ffd0e6" stop-opacity="0"/></radialGradient>
+<radialGradient id="hlVig" cx=".55" cy=".55" r=".75"><stop offset=".55" stop-color="#3a2d55" stop-opacity="0"/><stop offset="1" stop-color="#3a2d55" stop-opacity=".28"/></radialGradient>
+<clipPath id="hlScr"><rect x="-82" y="-176" width="164" height="352" rx="22"/></clipPath>
+<filter id="hlBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="hlSoft"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#hlWall)"/>
+<!-- window -->
+<g transform="translate(250 120)">
+<rect x="-14" y="-14" width="448" height="468" rx="10" fill="#efe7f2"/>
+<rect width="420" height="440" rx="4" fill="url(#hlSky)"/>
+<circle cx="300" cy="110" r="34" fill="#fff6ee" opacity=".95"/><circle cx="300" cy="110" r="70" fill="#fff6ee" opacity=".18"/>
+<g fill="#fff" opacity=".85"><circle cx="80" cy="70" r="2"/><circle cx="150" cy="40" r="1.5"/><circle cx="210" cy="150" r="1.6"/><circle cx="370" cy="210" r="1.4"/><circle cx="60" cy="190" r="1.3"/></g>
+<path d="M0 360 Q60 330 120 352 T240 340 T420 330 V440 H0Z" fill="#a98fc6" opacity=".7"/>
+<path d="M0 395 Q90 370 180 390 T420 378 V440 H0Z" fill="#8f79b6" opacity=".75"/>
+<rect x="206" width="8" height="440" fill="#efe7f2"/><rect y="216" width="420" height="8" fill="#efe7f2"/>
+<rect x="-30" y="448" width="480" height="16" rx="4" fill="#f3ecf4"/>
+</g>
+<path d="M210 96 H300 Q290 330 318 600 H196Z" fill="url(#hlCurt)"/>
+<path d="M640 96 H730 V600 H612 Q640 330 640 96Z" fill="url(#hlCurt)"/>
+<rect x="190" y="88" width="560" height="10" rx="5" fill="#bfb1d2"/>
+<!-- frame on wall -->
+<g transform="translate(1180 170)"><rect width="170" height="210" rx="8" fill="#f6f0f6"/><rect x="16" y="16" width="138" height="178" rx="4" fill="#efe1ec"/><circle cx="85" cy="105" r="40" fill="#f7c6dc"/><circle cx="85" cy="105" r="40" fill="#fff" opacity=".25"/></g>
+<!-- shelf -->
+<rect x="1110" y="430" width="300" height="12" rx="4" fill="#e9dbe3"/>
+<rect x="1140" y="366" width="22" height="64" rx="3" fill="#b9a6d6"/><rect x="1166" y="378" width="18" height="52" rx="3" fill="#f0b9cc"/><rect x="1188" y="360" width="24" height="70" rx="3" fill="#9fb3e0"/>
+<path d="M1330 430 c-10-30 0-58 18-66 c10 20 8 50 -2 66z" fill="#9cc8ae"/><path d="M1350 430 c4-28 22-46 40-48 c-2 22-18 42-36 48z" fill="#86b89b"/><rect x="1326" y="418" width="44" height="14" rx="4" fill="#efe3ea"/>
+<rect y="800" width="1600" height="100" fill="#d9c6d6"/><ellipse cx="800" cy="880" rx="560" ry="40" fill="#efe2ec" opacity=".8"/><!-- glow behind phone -->
+<circle cx="900" cy="470" r="330" fill="url(#hlGlow)"/>
+<!-- desk -->
+<rect x="80" y="650" width="1440" height="34" rx="6" fill="url(#hlDesk)"/>
+<rect x="110" y="684" width="1380" height="40" fill="url(#hlDeskF)"/>
+<rect x="150" y="724" width="26" height="200" fill="#b8998a"/><rect x="1424" y="724" width="26" height="200" fill="#b8998a"/>
+<ellipse cx="900" cy="662" rx="300" ry="26" fill="url(#hlPool)"/>
+<!-- lamp (off) -->
+<g transform="translate(330 0)"><ellipse cx="0" cy="650" rx="56" ry="8" fill="#b79e95" opacity=".45"/><rect x="-46" y="636" width="92" height="14" rx="7" fill="#efe4ea"/><path d="M-4 636 L-30 470 L-24 468 L4 636Z" fill="#e6d8e2"/><path d="M-90 470 Q-27 400 36 470Z" fill="#f2e6ee"/></g>
+<!-- books + mug -->
+<g transform="translate(470 0)"><rect x="0" y="626" width="170" height="24" rx="3" fill="#c9b7e2"/><rect x="12" y="604" width="150" height="22" rx="3" fill="#f2c6d6"/><rect x="4" y="586" width="160" height="18" rx="3" fill="#a9c1e6"/></g>
+<g transform="translate(690 0)"><rect x="0" y="582" width="58" height="68" rx="12" fill="#fbf4f7"/><path d="M58 598 q22 0 22 18 t-22 18" fill="none" stroke="#fbf4f7" stroke-width="9"/><path d="M18 568 q-8-14 4-26 M34 566 q-8-14 4-26" stroke="#fff" stroke-width="3" fill="none" opacity=".6" stroke-linecap="round"/></g>
+<!-- notebook -->
+<g transform="translate(1110 640) skewX(-30)"><rect x="0" y="0" width="190" height="12" rx="3" fill="#f6eef2"/><rect x="0" y="-2" width="190" height="4" fill="#e3d2de"/></g>
+<path d="M1240 632 l90 -6" stroke="#8f7fb6" stroke-width="5" stroke-linecap="round"/>
+<!-- phone on stand -->
+<g transform="translate(900 452)">
+<ellipse cx="0" cy="200" rx="120" ry="12" fill="#a88b8c" opacity=".35" filter="url(#hlSoft)"/>
+<path d="M-70 196 L-40 120 L40 120 L70 196Z" fill="#e7dbe4"/>
+<rect x="-96" y="-198" width="192" height="396" rx="34" fill="#2b2536"/>
+<rect x="-90" y="-192" width="180" height="384" rx="29" fill="#14111c"/>
+<g clip-path="url(#hlScr)"><rect x="-82" y="-176" width="164" height="352" fill="#fdf6fb"/><image href="mg/app_home.png" x="-82" y="-177" width="164" height="355" preserveAspectRatio="xMidYMid slice"/></g>
+<circle cx="0" cy="-48" r="58" fill="#ffc2de" opacity=".55" filter="url(#hlSoft)"/><image class="hl-scrorb" href="mg/live_seollem_a.svg" x="-42" y="-90" width="84" height="84"/><rect x="-82" y="-176" width="164" height="352" rx="22" fill="#fff" opacity=".07"/>
+<rect x="-28" y="-186" width="56" height="12" rx="6" fill="#0b0910"/>
+</g>
+<!-- floating orbs -->
+<g class="hl-orbs">
+<image class="hl-o o1" href="mg/live_seollem_a_s.svg" x="1068" y="250" width="64" height="64"/>
+<image class="hl-o o2" href="mg/live_pyeongon_b_s.svg" x="700" y="310" width="46" height="46"/>
+<image class="hl-o o3" href="mg/live_gippeum_c_s.svg" x="1116" y="400" width="40" height="40"/>
+</g>
+<rect width="1600" height="900" fill="url(#hlVig)"/>
+</svg>
+    <div class="hl-copy">
+      <div class="hl-l1">말로 부탁했더니,</div>
+      <h1 class="hl-h"><em class="mg-em">마음구슬</em>이 생겼어요</h1>
+    </div>
+  </div>
   <div class="hbento2">
     <div class="b2 b2-title">
       <div class="l1">말로 부탁했더니,</div>
