@@ -1853,6 +1853,41 @@ html body .s10pk img{height:auto!important;aspect-ratio:auto!important;max-width
 html body .s10rj img{height:auto!important;aspect-ratio:auto!important;max-width:none!important}
 html body .s10-rg{grid-template-columns:repeat(8,1fr)!important;gap:8px}
 @media (max-width:760px){html body .s10-pick{grid-template-columns:1fr}html body .s10-rg{grid-template-columns:repeat(4,1fr)!important}}
+
+.hs-orbw{position:absolute;left:50%;top:50%;width:1.75em;height:1.75em;transform:translate(-50%,-50%);pointer-events:none}
+html body .hero .hs-orbw .hs-orb{position:absolute;left:0;top:0;width:100%;height:100%;transform:none;animation:hsF2 6s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(120,100,170,.22))}
+@keyframes hsF2{50%{transform:translateY(-4%)}}
+.hs-z{position:absolute;right:2%;top:2%;width:.6em;height:.8em}
+.hs-z i{position:absolute;left:0;bottom:0;font-style:normal;font-family:SCDH,Pretendard,sans-serif;font-weight:normal;color:#b4adc7;letter-spacing:0;opacity:0;animation:hsZ 3.6s ease-out infinite}
+.hs-z i:nth-child(1){font-size:.16em;animation-delay:0s}
+.hs-z i:nth-child(2){font-size:.21em;animation-delay:1.2s}
+.hs-z i:nth-child(3){font-size:.27em;animation-delay:2.4s}
+@keyframes hsZ{0%{opacity:0;transform:translate(0,0) rotate(-8deg)}15%{opacity:1}70%{opacity:.9}100%{opacity:0;transform:translate(.9em,-1.6em) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.hs-z i{animation:none;opacity:.8}.hs-z i:nth-child(2){transform:translate(.3em,-.5em)}.hs-z i:nth-child(3){transform:translate(.6em,-1em)}html body .hero .hs-orbw .hs-orb{animation:none}}
+.s10f-pk{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.s10f-c{position:relative}
+.s10f-im{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 36px -18px rgba(140,90,200,.45)}
+.s10f-im>img:first-child{width:100%!important;height:auto;display:block;border:0!important;border-radius:0!important}
+html body .s10f-im .s10f-o{position:absolute;width:27%!important;height:auto;border:0!important;border-radius:0!important;transform:translate(-50%,-50%);animation:s10fO 4.5s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(60,30,90,.25))}
+html body .s10f-im .s10f-o.o2{animation-delay:-2.2s}
+@keyframes s10fO{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-58%)}}
+.s10f-cap{position:absolute;left:12px;bottom:12px;display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);font-size:14px;font-weight:600;color:#2d2b33}
+.s10f-cap i{font-style:normal;color:#9a7ae8}
+.s10f-tx{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.s10f-b{background:#faf8fd;border-radius:18px;padding:22px 24px}
+.s10f-b h4{margin:0 0 10px;font-size:16px;font-weight:700;color:#2d2b33;letter-spacing:-.02em}
+.s10f-b p,.s10f-b li{font-size:14px;line-height:1.75;color:#55505e;margin:0}
+.s10f-b b{color:#2d2b33}
+.s10f-b ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.s10f-b li b{margin-right:6px;color:#9a7ae8}
+@media (max-width:760px){.s10f-pk,.s10f-tx{grid-template-columns:1fr}}
+html body .t7-txt{justify-content:flex-start!important;text-align:left!important;align-items:flex-start!important}
+@media (min-width:901px){html body .t7-p{min-height:480px!important}}
+html body .s10f-im .s10f-o{width:38%!important}
+.hs-z{right:6%!important;top:20%!important}
+.hs-z i:nth-child(1){font-size:.11em!important}.hs-z i:nth-child(2){font-size:.15em!important}.hs-z i:nth-child(3){font-size:.19em!important}
+@keyframes hsZ{0%{opacity:0;transform:translate(0,0) rotate(-8deg)}15%{opacity:1}70%{opacity:.85}100%{opacity:0;transform:translate(.5em,-1.1em) rotate(8deg)}}
+html body .s10f-im .s10f-o{width:42%!important}@keyframes s10fO{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-54%)}}
 </style>
 </head>
 <body>
@@ -1876,7 +1911,7 @@ html body .s10-rg{grid-template-columns:repeat(8,1fr)!important;gap:8px}
   <div class="hs"><div class="hs-in">
     <div class="hs-team" aria-hidden="true"><div class="ht ht-l" style="left:4%;top:52%;--sz:74px;--d:0s"><img class="ht-o" src="mg/live_pyeongon_a_s.svg" alt=""><div class="ht-b">화면 흐름 메모 남겨 뒀어요<small>정민이 · 시나리오</small></div></div><div class="ht ht-r" style="right:6%;top:53%;--sz:80px;--d:3s"><img class="ht-o" src="mg/live_seollem_a_s.svg" alt=""><div class="ht-b">구슬 디자인 다 했어요!<small>척척이 · 디자인</small></div></div><div class="ht ht-l" style="left:14%;top:67%;--sz:64px;--d:6s"><img class="ht-o" src="mg/live_gippeum_b_s.svg" alt=""><div class="ht-b">프로토타입에 바로 넣을게요<small>민석이 · 프로토</small></div></div><div class="ht ht-r" style="right:15%;top:68%;--sz:68px;--d:9s"><img class="ht-o" src="mg/live_buran_c_s.svg" alt=""><div class="ht-b">깨어나는 모션도 붙일게요<small>희진이 · 모션</small></div></div><div class="ht ht-l" style="left:6%;top:82%;--sz:70px;--d:12s"><img class="ht-o" src="mg/live_hwanam_b_s.svg" alt=""><div class="ht-b">개발용 에셋도 정리 끝!<small>만능이 · 개발</small></div></div><div class="ht ht-r" style="right:4%;top:83%;--sz:76px;--d:15s"><img class="ht-o" src="mg/live_seulpeum_c_s.svg" alt=""><div class="ht-b">모두 반영됐는지 확인했어요 ✓<small>냉철이 · 총괄</small></div></div></div>
 
-    <h1 class="hs-word" aria-label="마음구슬"><span class="hs-l">마음</span><span class="hs-gap" aria-hidden="true"></span><span class="hs-r">구슬</span><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></h1>
+    <h1 class="hs-word" aria-label="마음구슬"><span class="hs-l">마음</span><span class="hs-gap" aria-hidden="true"></span><span class="hs-r">구슬</span><span class="hs-orbw"><img class="hs-orb" src="mg/app_orb_sleep.svg" alt=""><span class="hs-z" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></span></span></h1>
     <p class="hs-d">감정이 구슬로 떠오르는 앱,<br>2주 동안 사람 1명과 AI 6명이 한 팀이 되어 만들었어요.</p>
     <a class="hs-btn" href="https://genie9706.github.io/maeum-guseul-proto/" target="_blank" rel="noopener"><span class="hs-dot"></span>앱 미리보기</a>
   </div></div>
@@ -2065,7 +2100,15 @@ html body .s10-rg{grid-template-columns:repeat(8,1fr)!important;gap:8px}
   </ol>
 
   <div class="rgrid">
-    <figure class="rcard wide"><div class="rlab">2 · 그림체 샘플 10개</div><div class="s10b"><div class="s10-pick"><div class="s10pk"><img src="mg/s10_04.jpg" alt="아치 창 방"><span class="sp-cap"><i>④</i>아치 창 방<em>B</em></span><span class="sp-badge">선택</span></div><div class="s10pk"><img src="mg/s10_05.jpg" alt="달빛 방"><span class="sp-cap"><i>⑤</i>달빛 방<em>B</em></span><span class="sp-badge">선택</span></div></div><div class="s10-rest"><div class="s10-rl">탈락한 8개</div><div class="s10-rg"><div class="s10rj"><img src="mg/s10_01.jpg" alt="기본 방"><span>① 기본 방</span></div><div class="s10rj"><img src="mg/s10_02.jpg" alt="다락방"><span>② 다락방</span></div><div class="s10rj"><img src="mg/s10_03.jpg" alt="창가 카페"><span>③ 창가 카페</span></div><div class="s10rj"><img src="mg/s10_06.jpg" alt="구름 위"><span>⑥ 구름 위</span></div><div class="s10rj"><img src="mg/s10_07.jpg" alt="초록 언덕"><span>⑦ 초록 언덕</span></div><div class="s10rj"><img src="mg/s10_08.jpg" alt="햇살 방"><span>⑧ 햇살 방</span></div><div class="s10rj"><img src="mg/s10_09.jpg" alt="바다 보이는 방"><span>⑨ 바다 보이는 방</span></div><div class="s10rj"><img src="mg/s10_10.jpg" alt="클레이 방"><span>⑩ 클레이 방</span></div></div></div></div><div class="s10-key"><span><em>A</em>평면 파스텔 + 얇은 선</span><span><em>B</em>그라데이션만</span><span><em>C</em>그 사이</span></div><figcaption>“몽환스러운 느낌”으로 <b>④ ⑤</b> 선택</figcaption></figure>
+    <figure class="rcard wide s10f"><div class="rlab">2 · 고른 그림체</div>
+<div class="s10f-pk">
+ <div class="s10f-c"><div class="s10f-im"><img src="mg/s10_04.jpg" alt="아치 창 방 샘플"><img class="s10f-o" src="mg/live_seulpeum_a.svg" alt="" style="left:50%;top:64%"></div><span class="s10f-cap"><i>④</i>아치 창 방</span></div>
+ <div class="s10f-c"><div class="s10f-im"><img src="mg/s10_05.jpg" alt="달빛 방 샘플"><img class="s10f-o o2" src="mg/live_hwanam_a.svg" alt="" style="left:51%;top:64%"></div><span class="s10f-cap"><i>⑤</i>달빛 방</span></div>
+</div>
+<div class="s10f-tx">
+ <div class="s10f-b"><h4>왜 이 두 개였나요</h4><p>샘플 10개를 평면 파스텔+얇은 선, 그라데이션만, 그 사이의 세 갈래로 받아 구슬을 하나씩 얹어 비교했어요. ④와 ⑤는 선 없이 그라데이션만으로 그려서 구슬과 방이 한 장의 그림처럼 섞였고, 감정 구슬이 살 것 같은 <b>공상의 세계</b> 느낌이 났어요. 그래서 “몽환스러운 느낌”의 이 두 개를 골랐어요.</p></div>
+ <div class="s10f-b"><h4>완성까지 이렇게 다듬었어요</h4><ol><li><b>규칙 뽑기</b> ④⑤에서 규칙을 정했어요. 선 없이 그라데이션, 소품 없이 한 장의 일러스트, ④⑤ 수준의 밀도, 모든 방 같은 판형.</li><li><b>말로 다듬기</b> 이 규칙으로 방을 하나씩 그리게 하고 “너무 과해”, “너무 심플해”, “너무 AI 같아” 한마디씩 고쳐 밀도를 맞췄어요.</li><li><b>12개 방 완성</b> 오후의 방, 달빛 방, 구름 위 동동까지 같은 결의 방 12개가 나왔어요.</li></ol></div>
+</div></figure>
     <div class="rcard rules"><div class="rlab">3 · 샘플에서 뽑은 규칙</div><ol class="rlist"><li><span class="rk">선</span><b>선 없이 그라데이션</b><span class="rd">몽환적인 느낌으로만 그려요</span></li><li><span class="rk">구성</span><b>한 장의 일러스트</b><span class="rd">소품을 따로 얹지 않아요</span></li><li><span class="rk">밀도</span><b>④⑤ 수준</b><span class="rd">과하지도, 심플하지도 않게</span></li><li><span class="rk">묘사</span><b>AI 티 빼기</b><span class="rd">사실적인 물결·빛무늬는 단순하게</span></li><li><span class="rk">판형</span><b>모든 방 같게</b><span class="rd">세로 판형 · 바닥선 · 구슬 자리 통일</span></li></ol></div>
   </div>
 
