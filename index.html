@@ -1803,6 +1803,22 @@ html body .band{padding-left:24px!important}
 html body .cta{padding-left:56px!important}
 .tb{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .tb-logo{font-weight:400!important}
+
+.hs-team{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hs-in>*:not(.hs-team){position:relative;z-index:1}
+.ht{position:absolute;display:flex;align-items:center;gap:10px}
+.ht-l{left:4%}
+.ht-r{right:4%;flex-direction:row-reverse}
+.ht-o{width:46px;height:46px;flex:none;filter:drop-shadow(0 8px 12px rgba(120,80,160,.18));animation:htF 5s ease-in-out infinite;animation-delay:calc(var(--d) * -.7)}
+.ht-b{position:relative;background:rgba(255,255,255,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 24px -12px rgba(90,60,140,.28);border-radius:16px;padding:9px 14px;font-size:13px;font-weight:500;color:#2d2b33;line-height:1.35;white-space:nowrap;text-align:left;opacity:0;transform:translateY(6px) scale(.96);animation:htB 18s ease-in-out infinite;animation-delay:var(--d)}
+.ht-l .ht-b{border-bottom-left-radius:5px}
+.ht-r .ht-b{border-bottom-right-radius:5px}
+.ht-b small{display:block;margin-top:2px;font-size:11px;font-weight:500;color:#8a8494}
+@keyframes htF{50%{transform:translateY(-7px)}}
+@keyframes htB{0%{opacity:0;transform:translateY(6px) scale(.96)}3%,22%{opacity:1;transform:none}27%,100%{opacity:0;transform:translateY(-4px) scale(.98)}}
+@media (prefers-reduced-motion:reduce){.ht-o{animation:none}.ht-b{animation:none;opacity:1;transform:none}}
+@media (max-width:1180px){.ht-b{display:none}}
+@media (max-width:900px){.ht-o{width:34px;height:34px}.ht-l{left:3%}.ht-r{right:3%}}
 </style>
 </head>
 <body>
@@ -1824,8 +1840,10 @@ html body .cta{padding-left:56px!important}
 
   <div class="hs-bg" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
   <div class="hs"><div class="hs-in">
+    <div class="hs-team" aria-hidden="true"><div class="ht ht-l" style="top:14%;--d:0s"><img class="ht-o" src="mg/live_pyeongon_a_s.svg" alt=""><div class="ht-b">화면 흐름 메모 남겨 뒀어요<small>정민이 · 시나리오</small></div></div><div class="ht ht-r" style="top:20%;--d:3s"><img class="ht-o" src="mg/live_seollem_a_s.svg" alt=""><div class="ht-b">구슬 디자인 다 했어요!<small>척척이 · 디자인</small></div></div><div class="ht ht-l" style="top:44%;--d:6s"><img class="ht-o" src="mg/live_gippeum_b_s.svg" alt=""><div class="ht-b">프로토타입에 바로 넣을게요<small>민석이 · 프로토</small></div></div><div class="ht ht-r" style="top:50%;--d:9s"><img class="ht-o" src="mg/live_buran_c_s.svg" alt=""><div class="ht-b">깨어나는 모션도 붙일게요<small>희진이 · 모션</small></div></div><div class="ht ht-l" style="top:72%;--d:12s"><img class="ht-o" src="mg/live_hwanam_b_s.svg" alt=""><div class="ht-b">개발용 에셋도 정리 끝!<small>만능이 · 개발</small></div></div><div class="ht ht-r" style="top:78%;--d:15s"><img class="ht-o" src="mg/live_seulpeum_c_s.svg" alt=""><div class="ht-b">모두 반영됐는지 확인했어요 ✓<small>냉철이 · 총괄</small></div></div></div>
+
     <h1 class="hs-word" aria-label="마음구슬"><span class="hs-l">마음</span><span class="hs-gap" aria-hidden="true"></span><span class="hs-r">구슬</span><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></h1>
-    <p class="hs-d">감정이 구슬로 떠오르는 앱,<br>AI 팀에게 말로 부탁해서 만들었어요.</p>
+    <p class="hs-d">감정이 구슬로 떠오르는 앱,<br>2주 동안 사람 1명과 AI 6명이 한 팀이 되어 만들었어요.</p>
     <a class="hs-btn" href="https://genie9706.github.io/maeum-guseul-proto/" target="_blank" rel="noopener"><span class="hs-dot"></span>앱 미리보기</a>
   </div></div>
   <div class="hill">
