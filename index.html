@@ -1784,6 +1784,20 @@ html body .hero h1.hs-word .hs-orb{-webkit-text-fill-color:initial}
 @media (max-width:900px){.tb{padding:0 20px;height:60px}.tb-links{gap:18px}.tb-links a{font-size:14px}.hs-in{height:auto!important;min-height:0!important;padding:130px 0 90px!important}}
 @media (max-width:640px){.tb-links{display:none}}
 html body .site nav,html body nav{display:none!important}
+
+html body .hero h1.hs-word{background:none!important;color:#2d2b33!important;-webkit-text-fill-color:#2d2b33!important;animation:none!important}
+.hero{position:relative;background:linear-gradient(180deg,#f7f5f2 0%,#f9f5f8 80%,#fbf6fa 100%)!important}
+.hs{position:relative;z-index:1}
+.hs-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+.hs-bg i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.9;will-change:transform}
+.hs-bg .g1{width:62vw;height:62vw;left:19vw;top:18%;background:radial-gradient(circle,rgba(247,168,207,.75),rgba(247,168,207,0) 68%);animation:hsW1 14s ease-in-out infinite alternate}
+.hs-bg .g2{width:48vw;height:48vw;left:-8vw;top:-10%;background:radial-gradient(circle,rgba(255,197,138,.6),rgba(255,197,138,0) 68%);animation:hsW2 17s ease-in-out infinite alternate}
+.hs-bg .g3{width:52vw;height:52vw;right:-10vw;top:0;background:radial-gradient(circle,rgba(170,160,245,.65),rgba(156,193,242,0) 68%);animation:hsW3 19s ease-in-out infinite alternate}
+@keyframes hsW1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-6vw,-4%) scale(1.12)}100%{transform:translate(5vw,3%) scale(.95)}}
+@keyframes hsW2{0%{transform:translate(0,0) scale(1)}100%{transform:translate(14vw,18%) scale(1.2)}}
+@keyframes hsW3{0%{transform:translate(0,0) scale(1.05)}100%{transform:translate(-16vw,22%) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.hs-bg i{animation:none}}
+html body .hero>.hs-bg{position:absolute!important;inset:0!important;z-index:0!important}
 </style>
 </head>
 <body>
@@ -1803,6 +1817,7 @@ html body .site nav,html body nav{display:none!important}
   <div class="far" aria-hidden="true"><i class="m1"></i><i class="m2"></i></div>
 
 
+  <div class="hs-bg" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
   <div class="hs"><div class="hs-in">
     <h1 class="hs-word" aria-label="마음구슬"><span class="hs-l">마음</span><span class="hs-gap" aria-hidden="true"></span><span class="hs-r">구슬</span><img class="hs-orb" src="mg/live_seollem_a.svg" alt=""></h1>
     <p class="hs-d">감정이 구슬로 떠오르는 앱,<br>AI 팀에게 말로 부탁해서 만들었어요.</p>
