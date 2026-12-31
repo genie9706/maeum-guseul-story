@@ -2370,5 +2370,6 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 r.addEventListener('mouseenter',function(){hold=true});r.addEventListener('mouseleave',function(){hold=false});
 it.forEach(function(el,k){el.addEventListener('mouseenter',function(){if(i>=0)it[i].classList.remove('on');i=k;el.classList.add('on')})});
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[0].isIntersecting?start():stop()},{threshold:.3}).observe(r)}else start();})();</script>
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash)window.scrollTo(0,0);addEventListener('load',()=>{if(!location.hash)window.scrollTo(0,0)});</script>
 </body>
 </html>
