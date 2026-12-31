@@ -1704,6 +1704,30 @@
   @media (max-width:520px){.hbento2{grid-template-columns:1fr}.b2-title,.b2-orb,.b2-ai,.b2-me{grid-column:1}.b2-title{padding:30px;min-height:360px}.b2-pr{font-size:13px}}
   @media (prefers-reduced-motion:reduce){.b2,.b2-big,.b2-row img{animation:none}}
   @media (min-width:901px){.hbento2{height:min(calc(100vh - 110px),780px)!important;min-height:560px!important;padding-top:32px!important;padding-bottom:0!important}}
+
+.hbento2{display:none!important}
+.hb3{position:relative;z-index:2;box-sizing:border-box;max-width:1340px;margin:0 auto;padding:24px 48px 64px 200px;text-align:left}
+.hb3-in{background:#fff;border-radius:24px;padding:8px;box-shadow:0 30px 80px -30px rgba(80,60,120,.28),0 2px 6px rgba(0,0,0,.04);display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:clamp(460px,40vw,580px)}
+.h3t{background:#f5f5f6;border-radius:16px;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;box-sizing:border-box}
+.h3-title{grid-row:1/3;padding:40px 44px 36px}
+.h3-l1{font-family:PretendardT,Pretendard,sans-serif;font-weight:500;font-size:20px;color:#55505e;letter-spacing:-.01em}
+.h3-h{margin:14px 0 0!important;font-family:Pretendard,sans-serif!important;font-weight:700!important;font-size:clamp(46px,4.4vw,66px)!important;line-height:1.12!important;letter-spacing:-.025em!important;color:#1b1922;text-align:left}
+.h3-h .mg-em{font-size:1.1em}
+.h3-d{margin:auto 0 22px;font-size:16px;line-height:1.65;color:#6d6876;max-width:420px}
+.h3-more{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#1b1922;text-decoration:none;width:max-content}
+.h3-more span{color:#a45cff;transition:transform .25s}
+.h3-more:hover span{transform:translateX(4px)}
+.h3-stat b{font-family:Pretendard,sans-serif;font-weight:600;font-size:clamp(40px,3.6vw,54px);line-height:1;letter-spacing:-.03em;color:#1b1922}
+.h3-stat span{font-size:15px;font-weight:500;color:#45414c}
+.h3-dark{background:#15141a;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.h3-dark::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,120,180,.35),rgba(164,92,255,0) 70%);filter:blur(10px)}
+.h3-dark img{position:relative;width:62%;max-width:170px;animation:h3f 5s ease-in-out infinite}
+@keyframes h3f{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.h3-dark img{animation:none}}
+@media (max-width:1099px){.hb3{padding:24px 32px 56px}}
+@media (max-width:900px){.hb3-in{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}.h3-title{grid-row:auto;grid-column:1/3;padding:32px 28px;min-height:380px}.h3t:not(.h3-title){aspect-ratio:1/.8}.hb3{padding:16px 16px 48px}}
+.hb3 .h3-d{padding:0!important;margin:auto 0 22px!important;text-align:left!important;text-indent:0!important;max-width:440px!important;width:auto!important}.h3-h{margin-top:18px!important}
+.hb3 .h3-h{margin-top:30px!important}
 </style>
 </head>
 <body>
@@ -1730,6 +1754,19 @@
     <div class="b2 b2-ai"><div class="b2-num">AI 6</div><small class="b2-sm">디자인 · 시나리오 · 프로토타입 · 모션 · 개발 · 총괄</small><div class="b2-row"><img src="mg/live_seollem_a_s.svg" alt=""><img src="mg/live_pyeongon_b_s.svg" alt=""><img src="mg/live_gippeum_c_s.svg" alt=""><img src="mg/live_buran_a_s.svg" alt=""><img src="mg/live_hwanam_b_s.svg" alt=""><img src="mg/live_seulpeum_a_s.svg" alt=""></div></div>
     <div class="b2 b2-me"><div class="b2-num">사람 1</div><small class="b2-sm">정하고 고르는 역할</small></div>
   </div>
+
+  <div class="hb3"><div class="hb3-in">
+    <div class="h3t h3-title">
+      <div class="h3-l1">말로 부탁했더니,</div>
+      <h1 class="h3-h"><em class="mg-em">마음구슬</em>이<br>생겼어요</h1>
+      <p class="h3-d">“감정이 구슬로 떠오르는 앱 만들어 줘”<br>이 한마디로 시작해 AI 팀과 함께 만든 앱 이야기예요.</p>
+      <a class="h3-more" href="#story">이야기 보기 <span>→</span></a>
+    </div>
+    <div class="h3t h3-stat"><b>6</b><span>함께 일한 AI 팀원</span></div>
+    <div class="h3t h3-stat"><b>6</b><span>마음을 담는 감정 구슬</span></div>
+    <div class="h3t h3-stat"><b>1</b><span>정하고 고르는 사람</span></div>
+    <div class="h3t h3-dark"><img src="mg/live_seollem_a.svg" alt="설렘 구슬"></div>
+  </div></div>
   <div class="hx">
     <h1><span class="l1">말로 부탁했더니,</span><br><span class="t2"><em class="mg-em">마음구슬</em><span class="t-rest">이 생겼어요</span></span></h1>
     
