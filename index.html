@@ -1909,6 +1909,23 @@ html body .values{position:relative}html body .values::after{content:""!importan
 html body .values::after{bottom:90px!important}
 html body .compare{position:relative;padding-top:160px!important;padding-bottom:230px!important;margin-top:40px!important}html body .compare::before{content:"";position:absolute;top:0;left:56px;right:56px;height:1px;background:linear-gradient(90deg,transparent,rgba(192,85,143,.28) 30%,rgba(154,122,232,.28) 70%,transparent)}
 html body .values{padding-top:120px!important;padding-bottom:230px!important}html body .values::after{bottom:110px!important}html body .band>div.sty{padding-bottom:40px!important}
+
+.oc3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:0 auto}
+.oc3-col{display:flex;flex-direction:column;gap:10px}
+.oc3-col .cmp-h{margin:0}
+.oc3-x{border-radius:18px;padding:18px 20px;text-align:left;display:flex;flex-direction:column;gap:8px;flex:1}
+.oc3-x p{margin:0;font-size:14px;line-height:1.65}
+.oc3-x.ai{background:rgba(255,255,255,.75);border:1px solid #f1ecf8}
+.oc3-x.ai p{color:#55505e}
+.oc3-x.me{background:#15141c}
+.oc3-x.me p{color:#f3f0f8}
+.oc3-x.me em{font-style:normal;color:#ff9fcb;font-weight:700}
+.oc3-w{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.02em;padding:3px 9px;border-radius:999px}
+.oc3-x.ai .oc3-w{color:#fff;background:linear-gradient(135deg,#f7a8cf,#9a7ae8)}
+.oc3-x.me .oc3-w{color:#15141c;background:#fff}
+.orbcase .oc-head{text-align:center}
+@media (max-width:820px){.oc3{grid-template-columns:1fr;max-width:420px}}
+html body .values{padding-bottom:160px!important}html body .values::after{bottom:80px!important}
 </style>
 </head>
 <body>
@@ -2064,22 +2081,7 @@ html body .values{padding-top:120px!important;padding-bottom:230px!important}htm
 <div class="orbcase">
   <div class="oc-head"><div class="rlab">구슬은 이렇게 정해졌어요</div><h3>AI는 시안을 내고,<br>사람은 고르고 마무리했어요</h3></div>
 
-  <div class="cmp">
-    <div class="cmp-c"></div>
-    <div class="cmp-h"><span class="ev-t">처음 · 2D</span><div class="cmp-img"><img class="o2d" src="mg/orb1_2d.png" alt="2D 구슬"></div><b>평면 구슬 + 캐릭터 눈</b></div>
-    <div class="cmp-h"><span class="ev-t">2.5D · 글래스</span><div class="cmp-img"><img class="oglx" src="mg/glass_1.png" alt="글래스 구슬"></div><b>유리 느낌 구슬</b></div>
-    <div class="cmp-h fin"><span class="ev-t">최종 · 3D 서리 유리</span><div class="cmp-img"><img class="o3d" src="mg/live_seollem_a.svg" alt="최종 구슬"></div><b>지금의 마음구슬</b></div>
-
-    <div class="cmp-l ai"><span class="who ai">AI가 한 일</span></div>
-    <div class="cmp-x ai"><span>레퍼런스에서 질감·색·눈 모양을 정리했어요</span></div>
-    <div class="cmp-x ai"><span>스타일이 다른 시안 5개를 한 번에 보여 줬어요</span></div>
-    <div class="cmp-x ai"><span>3D 질감 시안을 여러 번 내고, 확정 뒤 구슬 309개·화면 42개를 한 번에 바꿨어요</span></div>
-
-    <div class="cmp-l me"><span class="who me">사람이 한 일</span></div>
-    <div class="cmp-x me"><span>레퍼런스를 건네고 흰 눈·감정색 눈썹 같은 표정 규칙을 정했어요</span></div>
-    <div class="cmp-x me"><span>5개 중 <em>투명한 유리 느낌</em>을 골랐어요</span></div>
-    <div class="cmp-x me"><span>“광택은 살짝, 눈썹은 진하게” 하고 색과 속빛을 직접 손봐 확정했어요</span></div>
-  </div>
+  <div class="oc3"><div class="oc3-col"><div class="cmp-h"><span class="ev-t">처음 · 2D</span><div class="cmp-img"><img class="o2d" src="mg/orb1_2d.png" alt="2D 구슬"></div><b>평면 구슬 + 캐릭터 눈</b></div><div class="oc3-x ai"><span class="oc3-w">AI</span><p>레퍼런스에서 질감·색·눈 모양을 정리했어요</p></div><div class="oc3-x me"><span class="oc3-w">사람</span><p>레퍼런스를 건네고 흰 눈·감정색 눈썹 같은 표정 규칙을 정했어요</p></div></div><div class="oc3-col"><div class="cmp-h"><span class="ev-t">2.5D · 글래스</span><div class="cmp-img"><img class="oglx" src="mg/glass_1.png" alt="글래스 구슬"></div><b>유리 느낌 구슬</b></div><div class="oc3-x ai"><span class="oc3-w">AI</span><p>스타일이 다른 시안 5개를 한 번에 보여 줬어요</p></div><div class="oc3-x me"><span class="oc3-w">사람</span><p>5개 중 <em>투명한 유리 느낌</em>을 골랐어요</p></div></div><div class="oc3-col"><div class="cmp-h fin"><span class="ev-t">최종 · 3D 서리 유리</span><div class="cmp-img"><img class="o3d" src="mg/live_seollem_a.svg" alt="최종 구슬"></div><b>지금의 마음구슬</b></div><div class="oc3-x ai"><span class="oc3-w">AI</span><p>3D 질감 시안을 여러 번 내고, 확정 뒤 구슬 309개·화면 42개를 한 번에 바꿨어요</p></div><div class="oc3-x me"><span class="oc3-w">사람</span><p>“광택은 살짝, 눈썹은 진하게” 하고 색과 속빛을 직접 손봐 확정했어요</p></div></div></div>
 </div>
 <div class="sty">
   <div class="sty-t"><div class="eyebrow">이야기</div><h2 class="sty-h">말로 부탁해서<br><em>만든 앱</em></h2><p class="sty-p">기획서도, 코드도 없이 시작했어요.<br>필요한 건 하고 싶은 말 한 줄이었어요.</p></div>
