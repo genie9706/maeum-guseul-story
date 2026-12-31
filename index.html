@@ -1828,6 +1828,9 @@ html body .hero h1.hs-word{font-family:SCDH,Pretendard,sans-serif!important;font
 @media (max-width:900px){.ht-o{width:calc(var(--sz,72px)*.6)!important;height:calc(var(--sz,72px)*.6)!important}}
 @media (max-width:900px){html body .hs-in .hs-team{position:static!important;order:9;display:flex;justify-content:center;align-items:flex-end;gap:10px;margin-top:36px}html body .hs-in .ht{position:static!important}html body .hs-in .ht:nth-child(odd){transform:translateY(-10px)}}
 .tb{transition:background .3s,backdrop-filter .3s,box-shadow .3s}html body .tb.tb-glass{background:rgba(255,255,255,.6)!important;backdrop-filter:blur(18px) saturate(1.4)!important;-webkit-backdrop-filter:blur(18px) saturate(1.4)!important;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 8px 24px -16px rgba(60,40,100,.25)}
+html body .cmp-h.fin .o3d,html body .cmp-h.fin.lit .o3d{filter:none!important;transition:none!important}
+html body .cmp-h.fin{background:#fff!important;transition:box-shadow .9s ease .2s,opacity .8s,translate .8s!important}
+html body .cmp-h.fin .ev-t,html body .cmp-h.fin.lit .ev-t{background:linear-gradient(135deg,#f7a8cf,#9a7ae8)!important;color:#fff!important;transition:none!important;animation:none!important}
 </style>
 </head>
 <body>
@@ -1978,21 +1981,7 @@ html body .hero h1.hs-word{font-family:SCDH,Pretendard,sans-serif!important;font
 
 <section class="band b1" id="story">
 <div class="intro-h center"><div class="eyebrow">이야기</div><h2>감정을 담는 작은 구슬,<br>마음구슬이에요</h2><p class="lead">하루의 마음을 적으면 구슬 하나가 떠올라요.<br>이 앱을 AI 팀원들과 어떻게 만들었는지 들려드릴게요.</p></div>
-<!-- PALETTE -->
-<div class="emo" style="--c:#F7A8CF;--k:#e0559a">
-  <div class="emo-bg"></div>
-  <div class="emo-l">
-    <div class="eyebrow">여섯 가지 감정 구슬</div>
-    <h2 class="emo-h">오늘 내 마음은<br>무슨 색일까요?</h2>
-    <p class="emo-p">일기를 쓰면 그날의 감정이 여섯 구슬 중 하나로 떠올라요.<br>이 페이지의 색도 모두 이 구슬에서 가져왔어요.</p>
-    <div class="emo-now"><span class="emo-num">01</span><span class="emo-of">/ 06</span></div>
-    <div class="emo-name">설렘</div>
-    <div class="emo-desc"><span class="emo-t">두근두근 기대되는 날</span><code class="emo-hex">#F7A8CF</code></div>
-    <div class="emo-bar"><i></i></div>
-  </div>
-  <div class="emo-r"><div class="emo-stage"><img class="emo-o on" src="mg/emo_seollem.svg" alt="설렘 구슬"><img class="emo-o" src="mg/emo_gippeum.svg" alt="기쁨 구슬"><img class="emo-o" src="mg/emo_pyeongon.svg" alt="평온 구슬"><img class="emo-o" src="mg/emo_seulpeum.svg" alt="슬픔 구슬"><img class="emo-o" src="mg/emo_hwanam.svg" alt="화남 구슬"><img class="emo-o" src="mg/emo_buran.svg" alt="불안 구슬"></div></div>
-  <div class="emo-dock" role="tablist"><button class="emo-d on" data-i="0" data-n="설렘" data-t="두근두근 기대되는 날" data-c="#F7A8CF" data-k="#e0559a" style="--c:#F7A8CF" aria-label="설렘"><img src="mg/live_seollem_c_s.svg" alt=""><span>설렘</span></button><button class="emo-d" data-i="1" data-n="기쁨" data-t="웃음이 나는 날" data-c="#FFC58A" data-k="#e08a2e" style="--c:#FFC58A" aria-label="기쁨"><img src="mg/live_gippeum_a_s.svg" alt=""><span>기쁨</span></button><button class="emo-d" data-i="2" data-n="평온" data-t="잔잔하고 편안한 날" data-c="#9FDCC0" data-k="#2f9a6c" style="--c:#9FDCC0" aria-label="평온"><img src="mg/live_pyeongon_b_s.svg" alt=""><span>평온</span></button><button class="emo-d" data-i="3" data-n="슬픔" data-t="마음이 가라앉은 날" data-c="#9CC1F2" data-k="#3f74c4" style="--c:#9CC1F2" aria-label="슬픔"><img src="mg/live_seulpeum_c_s.svg" alt=""><span>슬픔</span></button><button class="emo-d" data-i="4" data-n="화남" data-t="속상하고 답답한 날" data-c="#F39A9A" data-k="#d34a4a" style="--c:#F39A9A" aria-label="화남"><img src="mg/live_hwanam_a_s.svg" alt=""><span>화남</span></button><button class="emo-d" data-i="5" data-n="불안" data-t="마음이 뒤숭숭한 날" data-c="#C3B3F0" data-k="#7a5ad6" style="--c:#C3B3F0" aria-label="불안"><img src="mg/live_buran_b_s.svg" alt=""><span>불안</span></button></div>
-</div>
+
 
 <div class="orbcase">
   <div class="oc-head"><div class="rlab">구슬은 이렇게 정해졌어요</div><h3>AI는 시안을 내고,<br>사람은 고르고 마무리했어요</h3></div>
