@@ -1831,6 +1831,28 @@ html body .hero h1.hs-word{font-family:SCDH,Pretendard,sans-serif!important;font
 html body .cmp-h.fin .o3d,html body .cmp-h.fin.lit .o3d{filter:none!important;transition:none!important}
 html body .cmp-h.fin{background:#fff!important;transition:box-shadow .9s ease .2s,opacity .8s,translate .8s!important}
 html body .cmp-h.fin .ev-t,html body .cmp-h.fin.lit .ev-t{background:linear-gradient(135deg,#f7a8cf,#9a7ae8)!important;color:#fff!important;transition:none!important;animation:none!important}
+
+.s10b{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:stretch;margin-top:10px}
+.s10-pick{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.s10pk{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 0 0 2px #c9a0f0,0 18px 36px -16px rgba(140,90,200,.45)}
+.s10pk img{width:100%!important;height:100%;aspect-ratio:3/4;object-fit:cover;border:0!important;border-radius:0!important}
+.sp-cap{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);font-size:14px;font-weight:600;color:#2d2b33}
+.sp-cap i{font-style:normal;color:#9a7ae8}
+.sp-cap em{font-style:normal;font-size:11px;font-weight:700;color:#9a7ae8;background:#f1ebfd;border-radius:6px;padding:1px 6px}
+.sp-badge{position:absolute;top:12px;left:12px;padding:5px 11px;border-radius:999px;background:linear-gradient(135deg,#f7a8cf,#9a7ae8);color:#fff;font-size:12px;font-weight:700}
+.s10-rest{display:flex;flex-direction:column;gap:10px}
+.s10-rl{font-size:12px;font-weight:600;color:#9a96a6}
+.s10-rg{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1}
+.s10rj{position:relative;border-radius:10px;overflow:hidden;opacity:.55;filter:saturate(.5);transition:opacity .3s,filter .3s}
+.s10rj:hover{opacity:1;filter:none}
+.s10rj img{width:100%!important;height:100%;aspect-ratio:4/3;object-fit:cover;border:0!important;border-radius:0!important}
+.s10rj span{position:absolute;left:6px;bottom:5px;font-size:10px;font-weight:600;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+@media (max-width:760px){.s10b{grid-template-columns:1fr}.s10-rg{grid-template-columns:repeat(4,1fr)}}
+html body .s10b{grid-template-columns:1fr!important;gap:16px}
+html body .s10pk img{height:auto!important;aspect-ratio:auto!important;max-width:none!important}
+html body .s10rj img{height:auto!important;aspect-ratio:auto!important;max-width:none!important}
+html body .s10-rg{grid-template-columns:repeat(8,1fr)!important;gap:8px}
+@media (max-width:760px){html body .s10-pick{grid-template-columns:1fr}html body .s10-rg{grid-template-columns:repeat(4,1fr)!important}}
 </style>
 </head>
 <body>
@@ -2043,7 +2065,7 @@ html body .cmp-h.fin .ev-t,html body .cmp-h.fin.lit .ev-t{background:linear-grad
   </ol>
 
   <div class="rgrid">
-    <figure class="rcard wide"><div class="rlab">2 · 그림체 샘플 10개</div><div class="s10"><div class="sm"><img src="mg/s10_01.jpg" alt="기본 방"><span><i>①</i>기본 방<em>A</em></span></div><div class="sm"><img src="mg/s10_02.jpg" alt="다락방"><span><i>②</i>다락방<em>A</em></span></div><div class="sm"><img src="mg/s10_03.jpg" alt="창가 카페"><span><i>③</i>창가 카페<em>A</em></span></div><div class="sm pick"><img src="mg/s10_04.jpg" alt="아치 창 방"><span><i>④</i>아치 창 방<em>B</em></span></div><div class="sm pick"><img src="mg/s10_05.jpg" alt="달빛 방"><span><i>⑤</i>달빛 방<em>B</em></span></div><div class="sm"><img src="mg/s10_06.jpg" alt="구름 위"><span><i>⑥</i>구름 위<em>B</em></span></div><div class="sm"><img src="mg/s10_07.jpg" alt="초록 언덕"><span><i>⑦</i>초록 언덕<em>B</em></span></div><div class="sm"><img src="mg/s10_08.jpg" alt="햇살 방"><span><i>⑧</i>햇살 방<em>C</em></span></div><div class="sm"><img src="mg/s10_09.jpg" alt="바다 보이는 방"><span><i>⑨</i>바다 보이는 방<em>C</em></span></div><div class="sm"><img src="mg/s10_10.jpg" alt="클레이 방"><span><i>⑩</i>클레이 방<em>C</em></span></div></div><div class="s10-key"><span><em>A</em>평면 파스텔 + 얇은 선</span><span><em>B</em>그라데이션만</span><span><em>C</em>그 사이</span></div><figcaption>“몽환스러운 느낌”으로 <b>④ ⑤</b> 선택</figcaption></figure>
+    <figure class="rcard wide"><div class="rlab">2 · 그림체 샘플 10개</div><div class="s10b"><div class="s10-pick"><div class="s10pk"><img src="mg/s10_04.jpg" alt="아치 창 방"><span class="sp-cap"><i>④</i>아치 창 방<em>B</em></span><span class="sp-badge">선택</span></div><div class="s10pk"><img src="mg/s10_05.jpg" alt="달빛 방"><span class="sp-cap"><i>⑤</i>달빛 방<em>B</em></span><span class="sp-badge">선택</span></div></div><div class="s10-rest"><div class="s10-rl">탈락한 8개</div><div class="s10-rg"><div class="s10rj"><img src="mg/s10_01.jpg" alt="기본 방"><span>① 기본 방</span></div><div class="s10rj"><img src="mg/s10_02.jpg" alt="다락방"><span>② 다락방</span></div><div class="s10rj"><img src="mg/s10_03.jpg" alt="창가 카페"><span>③ 창가 카페</span></div><div class="s10rj"><img src="mg/s10_06.jpg" alt="구름 위"><span>⑥ 구름 위</span></div><div class="s10rj"><img src="mg/s10_07.jpg" alt="초록 언덕"><span>⑦ 초록 언덕</span></div><div class="s10rj"><img src="mg/s10_08.jpg" alt="햇살 방"><span>⑧ 햇살 방</span></div><div class="s10rj"><img src="mg/s10_09.jpg" alt="바다 보이는 방"><span>⑨ 바다 보이는 방</span></div><div class="s10rj"><img src="mg/s10_10.jpg" alt="클레이 방"><span>⑩ 클레이 방</span></div></div></div></div><div class="s10-key"><span><em>A</em>평면 파스텔 + 얇은 선</span><span><em>B</em>그라데이션만</span><span><em>C</em>그 사이</span></div><figcaption>“몽환스러운 느낌”으로 <b>④ ⑤</b> 선택</figcaption></figure>
     <div class="rcard rules"><div class="rlab">3 · 샘플에서 뽑은 규칙</div><ol class="rlist"><li><span class="rk">선</span><b>선 없이 그라데이션</b><span class="rd">몽환적인 느낌으로만 그려요</span></li><li><span class="rk">구성</span><b>한 장의 일러스트</b><span class="rd">소품을 따로 얹지 않아요</span></li><li><span class="rk">밀도</span><b>④⑤ 수준</b><span class="rd">과하지도, 심플하지도 않게</span></li><li><span class="rk">묘사</span><b>AI 티 빼기</b><span class="rd">사실적인 물결·빛무늬는 단순하게</span></li><li><span class="rk">판형</span><b>모든 방 같게</b><span class="rd">세로 판형 · 바닥선 · 구슬 자리 통일</span></li></ol></div>
   </div>
 
